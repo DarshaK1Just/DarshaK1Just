@@ -1,11 +1,12 @@
-# Reference-layout profile validation
+# Reference Plus — Validation
 
-Recreated from the supplied browser-preview screenshots. These checks are local, not a claim of exact live GitHub rendering or a global design ranking.
-
-- Hero: 774 x 224 viewBox, 75 shaded nodes and 197 projected edges, 20-second loop with typing text.
-- Four illustrated rounded project cards: 381 x 232 viewBox, motion cycles of 6–8 seconds.
-- Five logo lanes: 33 named technology entries, 40-second seamless alternating translation cycles. Original brand paths; selected icons use monochrome/contrast-adjusted variants.
-- Desktop viewports: 810 and 680 px, with 774 and 644 px content widths. Mobile viewport: 390 px. No horizontal overflow in local Chromium tests.
-- All local image references resolve; SVG XML parses; PNG stills decode; sampled hero, project-card and logo-lane motion confirmed by frame comparisons inside image elements.
-- Static fallback included. The README uses no inline script or external logo widgets.
-- GitHub's native styles, image filtering, mobile scaling and the externally hosted Komarev visitor badge can differ from the local rendering. No live GitHub push or rendering test was performed. The local browser preview uses a sample visitor count.
+- Preserves the selected Reference layout, project descriptions and maturity labels.
+- Neural header: 75 shaded nodes across five layers; bounded perspective projection; 24-second rotation loop.
+- Four animated project illustrations: moving workflow packets (9 s), GPU routing and memory activation (8–9 s), trace scan and anomaly pulse (6–10 s), linked robot-arm kinematics (12 s).
+- Existing 40-second scrolling logo lanes preserved unchanged.
+- Chromium screenshot rendering: 810, 680 and 390 px widths; no missing images or page overflow in offline preview.
+- Motion checked at two distinct times for the header, all four project images and first technology row, with SVGs loaded as image elements.
+- Static alternatives regenerated from actual animated assets for hero and four cards.
+- All local image references exist and SVG XML parses.
+- Komarev visitor identity preserved. Offline preview count is illustrative (1,093 from supplied screenshot).
+- No direct live GitHub deployment or rendering verification. GitHub may differ in spacing, animation preferences or image processing.

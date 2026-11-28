@@ -1,13 +1,13 @@
-<!-- Original reference-layout profile; local SVG images, no runtime JS. -->
+<!-- Reference Plus profile; local SVG images, no runtime JS. -->
 <div align="center">
 
-<img src="assets/reference-motion/hero-still.png" width="100%" alt="Darshak Kakani — Senior AI Engineer. Applied AI and machine learning; animated neural execution visualization."/>
+<img src="assets/reference-plus/hero-still.png" width="100%" alt="Darshak Kakani — Senior AI Engineer. Applied AI and machine learning; animated neural execution visualization."/>
 
 <p>
-<a href="https://linkedin.com/in/darshak-kakani-31277a1bb"><img src="assets/reference-motion/social-linkedin.svg" height="38" alt="LinkedIn"/></a>
-<a href="https://darshak-portfolio.lovable.app/"><img src="assets/reference-motion/social-portfolio.svg" height="38" alt="Portfolio"/></a>
-<a href="https://leetcode.com/u/Darshak_Hacks/"><img src="assets/reference-motion/social-leetcode.svg" height="38" alt="LeetCode"/></a>
-<a href="mailto:darshp554@gmail.com"><img src="assets/reference-motion/social-gmail.svg" height="38" alt="Email"/></a>
+<a href="https://linkedin.com/in/darshak-kakani-31277a1bb"><img src="assets/reference-plus/social-linkedin.svg" height="38" alt="LinkedIn"/></a>
+<a href="https://darshak-portfolio.lovable.app/"><img src="assets/reference-plus/social-portfolio.svg" height="38" alt="Portfolio"/></a>
+<a href="https://leetcode.com/u/Darshak_Hacks/"><img src="assets/reference-plus/social-leetcode.svg" height="38" alt="LeetCode"/></a>
+<a href="mailto:darshp554@gmail.com"><img src="assets/reference-plus/social-gmail.svg" height="38" alt="Email"/></a>
 <img src="https://komarev.com/ghpvc/?username=darshak1just&amp;label=PROFILE%20VIEWS&amp;color=5146A5&amp;style=for-the-badge" height="38" alt="Profile views"/>
 </p>
 
@@ -17,32 +17,32 @@
 
 I build intelligent systems across applied AI, machine learning and distributed infrastructure, with a focus on reliable execution, measurable performance and real-world impact.
 
-<img src="assets/reference-motion/focus.svg" width="100%" alt="Agentic AI &amp; LLM Engineering: orchestration, MCP, evaluation and RAG. Distributed AI infrastructure: durability, concurrency and recovery. Machine learning and multimodal AI: deep learning, speech and vision. ML systems research: GPU inference, post-training and optimization."/>
+<img src="assets/reference-plus/focus.svg" width="100%" alt="Agentic AI &amp; LLM Engineering: orchestration, MCP, evaluation and RAG. Distributed AI infrastructure: durability, concurrency and recovery. Machine learning and multimodal AI: deep learning, speech and vision. ML systems research: GPU inference, post-training and optimization."/>
 
 ## Selected Engineering Work
 
 <p align="center">
-<a href="https://github.com/DarshaK1Just/Agentfabric"><img src="assets/reference-motion/project-1-still.png" width="48%" alt="AgentFabric — Durable runtimes, deterministic replay and governed execution. In development"/></a>
-<a href="https://github.com/DarshaK1Just/TensorForge"><img src="assets/reference-motion/project-2-still.png" width="48%" alt="TensorForge — Memory-aware GPU inference and LLM post-training research. Research specification"/></a>
+<a href="https://github.com/DarshaK1Just/Agentfabric"><img src="assets/reference-plus/project-1-still.png" width="48%" alt="AgentFabric — Durable runtimes, deterministic replay and governed execution. In development"/></a>
+<a href="https://github.com/DarshaK1Just/TensorForge"><img src="assets/reference-plus/project-2-still.png" width="48%" alt="TensorForge — Memory-aware GPU inference and LLM post-training research. Research specification"/></a>
 </p>
 <p align="center">
-<a href="https://github.com/DarshaK1Just/agentic-rca"><img src="assets/reference-motion/project-3-still.png" width="48%" alt="Agentic RCA — Evidence-grounded investigation and deterministic log analysis. Implemented prototype"/></a>
-<a href="https://github.com/DarshaK1Just/kinetic-robotics-studio"><img src="assets/reference-motion/project-4-still.png" width="48%" alt="Kinetic Robotics — Interactive numerical experiments, robotics and simulation. Implemented learning platform"/></a>
+<a href="https://github.com/DarshaK1Just/agentic-rca"><img src="assets/reference-plus/project-3-still.png" width="48%" alt="Agentic RCA — Evidence-grounded investigation and deterministic log analysis. Implemented prototype"/></a>
+<a href="https://github.com/DarshaK1Just/kinetic-robotics-studio"><img src="assets/reference-plus/project-4-still.png" width="48%" alt="Kinetic Robotics — Interactive numerical experiments, robotics and simulation. Implemented learning platform"/></a>
 </p>
 
 [Explore all repositories ↗](https://github.com/DarshaK1Just?tab=repositories)
 
 ## Technical Stack
 
-<img src="assets/reference-motion/stack-1-still.png" width="100%" alt="AI &amp; MACHINE LEARNING: PyTorch, Hugging Face, Scikit-learn, OpenCV, NumPy, Pandas"/>
+<img src="assets/reference-plus/stack-1-still.png" width="100%" alt="AI &amp; MACHINE LEARNING: PyTorch, Hugging Face, Scikit-learn, OpenCV, NumPy, Pandas"/>
 
-<img src="assets/reference-motion/stack-2-still.png" width="100%" alt="AGENTIC AI &amp; LLM ENGINEERING: OpenAI, Anthropic, LangChain, LangGraph, MCP, NVIDIA, vLLM"/>
+<img src="assets/reference-plus/stack-2-still.png" width="100%" alt="AGENTIC AI &amp; LLM ENGINEERING: OpenAI, Anthropic, LangChain, LangGraph, MCP, NVIDIA, vLLM"/>
 
-<img src="assets/reference-motion/stack-3-still.png" width="100%" alt="LANGUAGES &amp; SOFTWARE ENGINEERING: Python, C++, Go, TypeScript, Java, JavaScript, FastAPI"/>
+<img src="assets/reference-plus/stack-3-still.png" width="100%" alt="LANGUAGES &amp; SOFTWARE ENGINEERING: Python, C++, Go, TypeScript, Java, JavaScript, FastAPI"/>
 
-<img src="assets/reference-motion/stack-4-still.png" width="100%" alt="DISTRIBUTED SYSTEMS &amp; DATA: PostgreSQL, Redis, MongoDB, MySQL, Node.js, SQLite"/>
+<img src="assets/reference-plus/stack-4-still.png" width="100%" alt="DISTRIBUTED SYSTEMS &amp; DATA: PostgreSQL, Redis, MongoDB, MySQL, Node.js, SQLite"/>
 
-<img src="assets/reference-motion/stack-5-still.png" width="100%" alt="CLOUD &amp; ML INFRASTRUCTURE: AWS, Azure, Docker, Kubernetes, Linux, Git, GitHub Actions"/>
+<img src="assets/reference-plus/stack-5-still.png" width="100%" alt="CLOUD &amp; ML INFRASTRUCTURE: AWS, Azure, Docker, Kubernetes, Linux, Git, GitHub Actions"/>
 
 <details>
 <summary>Technology names and research tools</summary>
